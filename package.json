@@ -1,0 +1,13 @@
+{
+  "name": "store-support-agent",
+  "version": "1.0.0",
+  "description": "AI support agent for an online store that answers from policies and order data and hands over to a human when the stakes are high or it is unsure.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "eval": "node eval/run.js"
+  },
+  "engines": { "node": ">=18" }
+}
